@@ -14,13 +14,18 @@ In this assignment, our goal was to set up the basic structure of our project. W
 
 ### Tasks Completed:
 
-1. Initial project setup in Unity.
-2. Basic game mechanics implemented.
-3. Initial art assets created and imported.
+1 - Set up project repository on Github and initialized codebase.
+2 - Reviewed project documentation and understood the functional requirements.
+3 - Identified the main modules/components of the project and created user stories and tasks for each module.
+4 - Set up the development environment and configured necessary tools (IDEs, JIRA, ZenHub, etc.).
+5 - Implemented the first set of user stories, including the basic game mechanics.
+6 - Created and imported initial art assets.
+7 - Conducted code reviews within the team to ensure code quality and adherence to coding standards.
+8 - Performed unit testing for the implemented features.
 
 ### Outcomes:
 
-We successfully set up the project and have a basic game that can be played. We're now working on refining the game mechanics and improving the art.
+We successfully set up the project and have a basic game that can be played. The initial implementation of game mechanics is in place, and we have started working on refining them. The art assets created so far have been imported into the project. Through code reviews and unit testing, we have ensured the quality of our codebase.
 
 ## Assignment 2
 
