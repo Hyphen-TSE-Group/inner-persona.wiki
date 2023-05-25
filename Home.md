@@ -14,14 +14,14 @@ In this assignment, our goal was to set up the basic structure of our project. W
 
 ### Tasks Completed:
 
-1 - Set up project repository on Github and initialized codebase.
-2 - Reviewed project documentation and understood the functional requirements.
-3 - Identified the main modules/components of the project and created user stories and tasks for each module.
-4 - Set up the development environment and configured necessary tools (IDEs, JIRA, ZenHub, etc.).
-5 - Implemented the first set of user stories, including the basic game mechanics.
-6 - Created and imported initial art assets.
-7 - Conducted code reviews within the team to ensure code quality and adherence to coding standards.
-8 - Performed unit testing for the implemented features.
+1. Set up project repository on Github and initialized codebase.
+2. Reviewed project documentation and understood the functional requirements.
+3. Identified the main modules/components of the project and created user stories and tasks for each module.
+4. Set up the development environment and configured necessary tools (IDEs, JIRA, ZenHub, etc.).
+5. Implemented the first set of user stories, including the basic game mechanics.
+6. Created and imported initial art assets.
+7. Conducted code reviews within the team to ensure code quality and adherence to coding standards.
+8. Performed unit testing for the implemented features.
 
 ### Outcomes:
 
