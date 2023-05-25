@@ -33,10 +33,24 @@ The focus of Assignment 2 was on refining our game mechanics and improving the o
 
 ### Tasks Completed:
 
-1. Refined game mechanics based on user feedback.
-2. Improved the quality of art assets.
-3. Implemented more complex AI behavior.
+1. Refined game mechanics based on user feedback:
+
+a) Adjusted player movement speed for better responsiveness.
+b) Implemented smoother camera transitions during gameplay.
+c) Tweaked enemy AI behavior to make it more challenging and engaging.
+d) Added power-ups to enhance player abilities.
+
+2. Improved the quality of art assets:
+
+a) Redesigned character models with higher resolution textures.
+b) Enhanced visual effects for in-game actions.
+c) Updated environmental elements for a more immersive experience.
+
+3. Implemented more complex AI behavior:
+
+a) Developed advanced enemy AI algorithms for more intelligent decision-making.
+b) Created dynamic enemy spawn patterns for increased difficulty.
 
 ### Outcomes:
 
-We've made significant improvements to the game in this assignment. The player experience is much smoother, and we're receiving positive feedback on the changes we've made.
+Through the refinements made in this assignment, we have significantly enhanced the player experience. The game mechanics now feel more polished and responsive, thanks to adjustments in player movement and camera transitions.
